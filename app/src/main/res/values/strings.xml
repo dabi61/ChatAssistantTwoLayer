@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Screen Semantic Scanner</string>
+    <string name="accessibility_service_label">Screen Semantic Scanner</string>
+    <string name="accessibility_service_description">Reads visible screen text only after you tap the floating Scan bubble. It does not click, type, or send data to a server.</string>
+</resources>
